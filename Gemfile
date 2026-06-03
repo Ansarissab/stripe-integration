@@ -50,7 +50,7 @@ gem "pundit", "2.5.2"
 
 # Stripe subscription billing (Pay wraps Stripe + the hosted billing portal)
 gem "pay", "11.6.1"
-gem "stripe", "19.1.0"
+gem "stripe", "19.2.0"
 
 # PDF generation (pure Ruby, no binary deps)
 gem "hexapdf", "1.8.0"
