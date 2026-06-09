@@ -53,7 +53,7 @@ gem "pay", "11.6.1"
 gem "stripe", "19.1.0"
 
 # PDF generation (pure Ruby, no binary deps)
-gem "hexapdf", "1.8.0"
+gem "hexapdf", "1.9.0"
 
 # Minimal admin dashboard (separate AdminUser; lives at /admin)
 gem "activeadmin", "3.5.1"
